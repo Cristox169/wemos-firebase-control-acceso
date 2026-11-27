@@ -3,11 +3,11 @@ COMO EJECUTAR EN ANDROID STUDIO
 
 El archivo .zip NO se abre directamente como proyecto. Hay que descomprimirlo.
 
-1. Descomprima WemosFirebase.zip (o WemosFirebase-AndroidStudio.zip).
+1. Descomprima WemosFirebase.zip (o ControlAccesoIoT-EVA3-AndroidStudio.zip).
 2. En Android Studio: File > Open.
 3. Seleccione la carpeta que contiene settings.gradle.kts.
    - En WemosFirebase.zip suele ser la carpeta WemosFirebase.
-   - En WemosFirebase-AndroidStudio.zip es la misma carpeta que se crea
+   - En ControlAccesoIoT-EVA3-AndroidStudio.zip es la misma carpeta que se crea
      al extraer el ZIP.
    No seleccione el archivo .zip ni una carpeta que solo contenga otra carpeta.
 4. Espere a que termine "Gradle Sync".
@@ -23,7 +23,7 @@ Si no hay emulador:
 Si aparece un error de SDK:
   File > Project Structure > SDK Location y seleccione el Android SDK.
 
-La version WemosFirebase-AndroidStudio.zip ya incluye local.properties para
+La version ControlAccesoIoT-EVA3-AndroidStudio.zip ya incluye local.properties para
 este equipo; la version WemosFirebase.zip es portable y Android Studio genera
 ese archivo al sincronizar.
 

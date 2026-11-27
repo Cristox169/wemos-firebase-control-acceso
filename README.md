@@ -68,7 +68,7 @@ WemosFirebase/
 > Pasos exactos en [`ABRIR_AQUI.txt`](ABRIR_AQUI.txt).
 
 1. Descomprima `WemosFirebase.zip` o use la versión ya preparada
-   [`dist/WemosFirebase-AndroidStudio.zip`](dist/WemosFirebase-AndroidStudio.zip),
+   [`dist/ControlAccesoIoT-EVA3-AndroidStudio.zip`](dist/ControlAccesoIoT-EVA3-AndroidStudio.zip),
    que incluye `local.properties` para este equipo.
 2. Android Studio → `File > Open` → seleccione la carpeta `WemosFirebase`.
 3. Espere la sincronización de Gradle. Si no aparece Run:
@@ -233,7 +233,7 @@ Detalle de tramas, estados y códigos en [`docs/PROTOCOLO.md`](docs/PROTOCOLO.md
 ## Entrega
 
 - [`dist/WemosFirebase.zip`](dist/WemosFirebase.zip): código fuente portable.
-- [`dist/WemosFirebase-AndroidStudio.zip`](dist/WemosFirebase-AndroidStudio.zip):
+- [`dist/ControlAccesoIoT-EVA3-AndroidStudio.zip`](dist/ControlAccesoIoT-EVA3-AndroidStudio.zip):
   el mismo código con `local.properties` para abrir y ejecutar directamente en
   este equipo.
 - [`dist/WemosFirebase-debug.apk`](dist/WemosFirebase-debug.apk): APK ya

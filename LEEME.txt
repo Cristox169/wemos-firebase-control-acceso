@@ -24,7 +24,7 @@ el ZIP y abra la CARPETA que contiene settings.gradle.kts.
 3. Espere la sincronizacion de Gradle.
 4. Ejecute la configuracion "app" en un emulador o telefono con Android 7.0+.
 
-Si usa WemosFirebase-AndroidStudio.zip, ya trae local.properties para este
+Si usa ControlAccesoIoT-EVA3-AndroidStudio.zip, ya trae local.properties para este
 equipo. El APK listo para instalar esta en dist/WemosFirebase-debug.apk.
 Pasos detallados en ABRIR_AQUI.txt.
 
