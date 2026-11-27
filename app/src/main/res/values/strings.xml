@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WemosFirebase</string>
+    <string name="app_subtitle">Control de acceso IoT</string>
+    <string name="login_title">WemosFirebase</string>
+    <string name="login_subtitle">Panel de control de acceso · Wemos D1 mini + Firebase</string>
+    <string name="login_user">Usuario</string>
+    <string name="login_password">Contraseña</string>
+    <string name="login_action">INGRESAR</string>
+    <string name="login_footer">TI3042 · Unidad 3 · Integración de Smart Devices</string>
+</resources>

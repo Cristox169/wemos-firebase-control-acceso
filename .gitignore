@@ -1,0 +1,12 @@
+.gradle/
+**/build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+app/google-services.json
+*.jks
+*.keystore
+emulator_*.log
+emulator_err*.log

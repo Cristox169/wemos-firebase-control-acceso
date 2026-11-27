@@ -1,0 +1,50 @@
+WemosFirebase - Control de acceso IoT
+=====================================
+
+Aplicacion Android (Kotlin) + firmware ESP8266 (Wemos D1 mini) para abrir y
+cerrar una barrera con un servomotor, leer un HC-SR04 y una LDR, y sincronizar
+telemetria con Firebase Realtime Database.
+
+CONTENIDO
+---------
+- app/          Codigo fuente Android Studio del proyecto.
+- firmware/     Sketch del Wemos D1 mini y sketch de autoverificacion.
+- firebase/     Reglas de Realtime Database para cerrar el acceso.
+- tools/        Simulador TCP en Node.js para probar sin hardware.
+- docs/         Cumplimiento de la escala, protocolo, seguridad, pruebas y capturas.
+- dist/         ZIP del codigo fuente (mismo contenido del repositorio).
+
+ABRIR Y COMPILAR
+----------------
+1. Abra la carpeta raiz en Android Studio (File > Open).
+2. Espere la sincronizacion de Gradle.
+3. Ejecute la configuracion "app" en un emulador o telefono con Android 7.0+.
+
+Credencial inicial de la app: usuario "admin", contrasena "Admin123!".
+La app solo permite 3 intentos; despues bloquea 30 segundos. Para una entrega
+real cambie DEFAULT_PASSWORD en SecurityManager.kt y reinstale (no hay pantalla
+de cambio de contrasena).
+
+PROBAR SIN HARDWARE
+------------------
+1. Instale Node.js y ejecute:  node tools/simulador_wemos.js
+2. En el telefono/emulador, si usa emulador ejecute:
+   adb reverse tcp:8080 tcp:8080
+3. En Ajustes use host 127.0.0.1 y puerto 8080.
+4. Pulse CONECTAR. Tambien puede pulsar DEMO para simular sin servidor.
+
+FIREBASE (OPCIONAL)
+-------------------
+Cree su propio proyecto en Firebase, habilite Realtime Database y pegue la URL
+https://...firebaseio.com en Ajustes. El token es opcional. No se incluye
+google-services.json ni credenciales reales. Aplique las reglas de
+firebase/database.rules.json y use Firebase Authentication antes de produccion.
+
+SEGURIDAD
+---------
+El enlace TCP usa HMAC-SHA256 para autenticar e integrar cada trama. HMAC no
+cifra el contenido; para datos confidenciales use TLS o una red aislada. Firebase
+siempre via HTTPS. El firmware usa setInsecure() solo para laboratorio: en
+produccion valide el certificado. Nada de esto constituye una certificacion ISO.
+
+Documentacion detallada: README.md y docs/.

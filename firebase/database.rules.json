@@ -1,0 +1,29 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "acceso": {
+      ".read": "auth != null",
+      ".write": "auth != null",
+      "telemetria": {
+        ".validate": "newData.hasChildren(['seq','dist','luz','servo','verde','rojo','emerg','modo','ts'])"
+      },
+      "comandos": {
+        ".validate": "newData.hasChildren(['seq','cmd','ts'])"
+      },
+      "estado": {
+        ".validate": "newData.hasChildren(['ultimoCmdSeq','cmd','ok','ts'])"
+      },
+      "eventos": {
+        "$evento": {
+          ".validate": "newData.hasChildren(['evento','detalle','ts'])"
+        }
+      },
+      "historial": {
+        "$muestra": {
+          ".validate": "newData.hasChildren(['seq','dist','luz','servo','verde','rojo','emerg','modo','ts'])"
+        }
+      }
+    }
+  }
+}
