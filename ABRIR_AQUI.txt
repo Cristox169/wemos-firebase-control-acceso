@@ -1,0 +1,34 @@
+COMO EJECUTAR EN ANDROID STUDIO
+===============================
+
+El archivo .zip NO se abre directamente como proyecto. Hay que descomprimirlo.
+
+1. Descomprima WemosFirebase.zip (o WemosFirebase-AndroidStudio.zip).
+2. En Android Studio: File > Open.
+3. Seleccione la carpeta WemosFirebase, la que contiene settings.gradle.kts.
+   No seleccione el archivo .zip.
+4. Espere a que termine "Gradle Sync".
+5. Arriba a la derecha elija el modulo "app" y un emulador o telefono.
+6. Pulse el boton verde Run (triangulo).
+
+Si no aparece Run:
+  File > Sync Project with Gradle Files.
+
+Si no hay emulador:
+  Tools > Device Manager > Create Device (por ejemplo Pixel 8, API 37).
+
+Si aparece un error de SDK:
+  File > Project Structure > SDK Location y seleccione el Android SDK.
+
+La version WemosFirebase-AndroidStudio.zip ya incluye local.properties para
+este equipo; la version WemosFirebase.zip es portable y Android Studio genera
+ese archivo al sincronizar.
+
+Credencial inicial de la app:
+  usuario: admin
+  contrasena: Admin123!
+
+Para instalar sin Android Studio, use el APK:
+  adb install -r dist/WemosFirebase-debug.apk
+
+Documentacion completa: README.md y docs/GUIA_RAPIDA.md.

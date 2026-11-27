@@ -60,9 +60,19 @@ WemosFirebase/
 
 ## Puesta en marcha de la app
 
-1. Abra la carpeta raíz del repositorio en Android Studio.
-2. Espere la sincronización de Gradle.
-3. Ejecute la configuración `app`.
+> **No abra el archivo `.zip` directamente en Android Studio.** Descomprímalo y
+> abra la **carpeta** que contiene `settings.gradle.kts`. Si selecciona el ZIP en
+> `File > Open`, Android Studio no reconoce el proyecto ni muestra el botón Run.
+> Pasos exactos en [`ABRIR_AQUI.txt`](ABRIR_AQUI.txt).
+
+1. Descomprima `WemosFirebase.zip` o use la versión ya preparada
+   [`dist/WemosFirebase-AndroidStudio.zip`](dist/WemosFirebase-AndroidStudio.zip),
+   que incluye `local.properties` para este equipo.
+2. Android Studio → `File > Open` → seleccione la carpeta `WemosFirebase`.
+3. Espere la sincronización de Gradle. Si no aparece Run:
+   `File > Sync Project with Gradle Files`.
+4. Seleccione el módulo `app` y un emulador o teléfono, y pulse **Run**.
+5. Ejecute la configuración `app`.
 4. Inicie sesión con **usuario `admin`** y **contraseña `Admin123!`**.
    - La contraseña se guarda derivada, nunca en texto plano.
    - Tras 3 intentos fallidos la cuenta se bloquea 30 segundos.
@@ -220,10 +230,15 @@ Detalle de tramas, estados y códigos en [`docs/PROTOCOLO.md`](docs/PROTOCOLO.md
 
 ## Entrega
 
-El ZIP con el código fuente está en
-[`dist/WemosFirebase.zip`](dist/WemosFirebase.zip). Incluye la app, el firmware,
-las reglas, el simulador, la documentación y las capturas; excluye artefactos de
-compilación, `local.properties` y credenciales.
+- [`dist/WemosFirebase.zip`](dist/WemosFirebase.zip): código fuente portable.
+- [`dist/WemosFirebase-AndroidStudio.zip`](dist/WemosFirebase-AndroidStudio.zip):
+  el mismo código con `local.properties` para abrir y ejecutar directamente en
+  este equipo.
+- [`dist/WemosFirebase-debug.apk`](dist/WemosFirebase-debug.apk): APK ya
+  compilado para instalar sin Android Studio.
+
+Los ZIP incluyen la app, el firmware, las reglas, el simulador, la documentación
+y las capturas; excluyen artefactos de compilación y credenciales.
 
 ---
 
