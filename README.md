@@ -63,6 +63,8 @@ WemosFirebase/
 > **No abra el archivo `.zip` directamente en Android Studio.** Descomprímalo y
 > abra la **carpeta** que contiene `settings.gradle.kts`. Si selecciona el ZIP en
 > `File > Open`, Android Studio no reconoce el proyecto ni muestra el botón Run.
+> Tampoco abra una carpeta que solo contenga otra carpeta: debe ver
+> `settings.gradle.kts` al mismo nivel que `app/`, `gradle/` y `build.gradle.kts`.
 > Pasos exactos en [`ABRIR_AQUI.txt`](ABRIR_AQUI.txt).
 
 1. Descomprima `WemosFirebase.zip` o use la versión ya preparada
